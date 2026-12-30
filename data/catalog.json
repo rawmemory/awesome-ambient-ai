@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo": "rawmemory/awesome-ambient-ai",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-30",
   "items": [
     {
       "id": "openai-skydive",
@@ -1343,6 +1343,59 @@
       "source_type": "github",
       "discovered_at": "2026-12-15",
       "published_at": "2026-12-15"
+    },
+    {
+      "id": "arxiv-2612-44286-tickcua",
+      "title": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+      "repo": "",
+      "url": "https://arxiv.org/abs/2612.44286",
+      "secondary_url": "https://huggingface.co/datasets/sungguk/TickCUA-Boards",
+      "secondary_label": "Data",
+      "category": "research-benchmarks",
+      "stages": [
+        "sense",
+        "anticipate",
+        "act"
+      ],
+      "kind": "paper",
+      "summary": "A 0.2M-parameter policy watches a job list and waits for the controls to unlock before acting on an earlier alert.",
+      "why_it_matters": "Reversing the alerts changes the required click on the same final screen.",
+      "channels": "",
+      "local_first": "n/a",
+      "storage": "",
+      "license": "",
+      "status": "research",
+      "stars": null,
+      "metric_label": "arXiv:2612.44286",
+      "source_type": "paper",
+      "discovered_at": "2026-12-28",
+      "published_at": "2026-12-30"
+    },
+    {
+      "id": "arxiv-2612-30293-aicc-bench",
+      "title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+      "repo": "",
+      "url": "https://arxiv.org/abs/2612.30293",
+      "secondary_url": "https://huggingface.co/datasets/sungguk/aicc-bench",
+      "secondary_label": "Data",
+      "category": "research-benchmarks",
+      "stages": [
+        "sense",
+        "anticipate"
+      ],
+      "kind": "paper",
+      "summary": "Tests when a voice assistant needs a fresh search during a call and when the caller hears a correct answer.",
+      "why_it_matters": "Retrieval history changes whether the assistant should search again on a follow-up.",
+      "channels": "",
+      "local_first": "n/a",
+      "storage": "",
+      "license": "",
+      "status": "research",
+      "stars": null,
+      "metric_label": "arXiv:2612.30293",
+      "source_type": "paper",
+      "discovered_at": "2026-12-18",
+      "published_at": "2026-12-30"
     },
     {
       "id": "weiser-calm-technology-1995",
