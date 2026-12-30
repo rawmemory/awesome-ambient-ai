@@ -13,8 +13,8 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0" /></a>
-  <img src="https://img.shields.io/badge/Reviewed_Entries-65-10b981.svg" alt="Reviewed Entries" />
-  <img src="https://img.shields.io/badge/Updated-2026--12--15-1f2937.svg" alt="Last Updated" />
+  <img src="https://img.shields.io/badge/Reviewed_Entries-67-10b981.svg" alt="Reviewed Entries" />
+  <img src="https://img.shields.io/badge/Updated-2026--12--30-1f2937.svg" alt="Last Updated" />
 </p>
 
 <p align="center">
@@ -33,10 +33,10 @@ A strictly curated, human-reviewed catalog of **Ambient AI** — intelligence th
 
 | Stage | Systems Covered | Focus |
 | :--- | ---: | :--- |
-| **`01` · Sense Environment** | 56 | Continuously observe screen video, ambient audio, wearables, meetings, and OS/event streams. |
+| **`01` · Sense Environment** | 58 | Continuously observe screen video, ambient audio, wearables, meetings, and OS/event streams. |
 | **`02` · Retain Context** | 32 | Persist personal context, continuous learning, and privacy-bounded vaults across sessions and models. |
-| **`03` · Anticipate & Trigger** | 31 | Judge when to intervene vs. stay calm via event triggers, proactive timing models, and approval inboxes. |
-| **`04` · Act & Co-Exist** | 33 | Execute via full-duplex foreground GUI/overlays or quiet 24/7 background runs with instant human takeover. |
+| **`03` · Anticipate & Trigger** | 33 | Judge when to intervene vs. stay calm via event triggers, proactive timing models, and approval inboxes. |
+| **`04` · Act & Co-Exist** | 34 | Execute via full-duplex foreground GUI/overlays or quiet 24/7 background runs with instant human takeover. |
 
 > In the tables below, the **Loop** column shows which stages each entry covers: `01` Sense · `02` Remember · `03` Anticipate · `04` Act.
 
@@ -60,19 +60,19 @@ Real **Ambient AI** is neither a chat box you manually prompt nor a static trigg
 - [Proactive Intelligence & Personal Context Memory](#proactive-intelligence-personal-context-memory) (11)
 - [Production Verticals (Clinical Scribes & Bot-Free Meetings)](#production-verticals-clinical-scribes-bot-free-meetings) (6)
 - [Privacy, Local-First Sovereignty & Real-Time Safeguards](#privacy-local-first-sovereignty-real-time-safeguards) (3)
-- [Foundational Research, Surveys & Benchmarks](#foundational-research-surveys-benchmarks) (9)
+- [Foundational Research, Surveys & Benchmarks](#foundational-research-surveys-benchmarks) (11)
 - [Graveyard, Pivots & Privacy Backlash](#graveyard-pivots-privacy-backlash) (6)
 
 ---
 
 ## Recently Reviewed Highlights
 
+- **[TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)** · [Data](https://huggingface.co/datasets/sungguk/TickCUA-Boards) (arXiv:2612.44286 · `01` `03` `04`) — A 0.2M-parameter policy watches a job list and waits for the controls to unlock before acting on an earlier alert.
+- **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293)** · [Data](https://huggingface.co/datasets/sungguk/aicc-bench) (arXiv:2612.30293 · `01` `03`) — Tests when a voice assistant needs a fresh search during a call and when the caller hears a correct answer.
 - **[Home Assistant](https://github.com/home-assistant/core)** · [Site](https://www.home-assistant.io) (92,876★ · `01` `03` `04`) — Open-source local-first home automation OS integrating thousands of physical sensors, local Assist voice pipelines, and…
 - **[Hindsight](https://github.com/hindsightai/hindsight)** · [Site](https://hindsight.ai/oss) (73,495★ · `02` `03`) — Self-learning open-source agent memory engine designed so agents continuously retain user preferences and improve acros…
 - **[Cua](https://github.com/trycua/cua)** · [Site](https://cua.ai) (35,852★ · `01` `04`) — Open-source infrastructure for Computer-Use Agents: lightweight macOS/Linux VM sandboxes, cross-OS drivers, and evaluat…
 - **[Meetily](https://github.com/Zackriya-Solutions/meetily)** · [Site](https://meetily.ai) (33,508★ · `01` `02`) — Privacy-first open-source AI meeting assistant for macOS, Windows, and Linux capturing system/mic audio locally without…
-- **[ego (lite)](https://github.com/citrolabs/ego-lite)** · [Site](https://lite.ego.app) (28,002★ · `01` `04`) — Agent-native Chromium browser built for seamless two-way human + AI co-presence, letting external agents (Codex, Claude…
-- **[Screenpipe](https://github.com/screenpipe/screenpipe)** · [Site](https://screenpipe.com) (22,780★ · `01` `02` `03`) — 24/7 local screen and audio recorder backed by local SQLite; pivoted in YC S26 toward discovering recurring workflows w…
 
 ---
 
@@ -182,6 +182,8 @@ Real **Ambient AI** is neither a chat box you manually prompt nor a static trigg
 | Source / Case | Signal / Date | Loop | Type | Status | Core Finding & Takeaway |
 | :--- | ---: | :---: | :---: | :---: | :--- |
 | **[OSWorld (Benchmark Suite)](https://github.com/xlang-ai/OSWorld)** · [Leaderboard](https://os-world.github.io) | 3,303★ | `01` `04` | Github | Active | Real-computer multimodal agent benchmark evaluating open-ended multi-app desktop tasks; OSWorld 2.1 served as OpenAI's headline latency/accuracy test for Skydive (11 min → 2 min). **Takeaway**: De facto yardstick for measuring whether real-time desktop agents actually finish messy multi-app work reliably. |
+| **[TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)** · [Data](https://huggingface.co/datasets/sungguk/TickCUA-Boards) | arXiv:2612.44286 · 2026-12-28 | `01` `03` `04` | Paper | Paper | A 0.2M-parameter policy watches a job list and waits for the controls to unlock before acting on an earlier alert. **Takeaway**: Reversing the alerts changes the required click on the same final screen. |
+| **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293)** · [Data](https://huggingface.co/datasets/sungguk/aicc-bench) | arXiv:2612.30293 · 2026-12-18 | `01` `03` | Paper | Paper | Tests when a voice assistant needs a fresh search during a call and when the caller hears a correct answer. **Takeaway**: Retrieval history changes whether the assistant should search again on a follow-up. |
 | **[PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent](https://arxiv.org/abs/2612.08826)** | arXiv:2612.08826 · 2026-12-09 | `02` `03` | Paper | Paper | Studies how proactive agents should adapt intervention timing and style based on inferred personal profiles rather than one-size-fits-all triggers. **Takeaway**: Directly tackles the core annoyance of naive Ambient AI: interrupting the wrong user at the wrong moment. |
 | **[LifeTrail: Multimodal Memory & Proactive Assistance over Life Traces](https://arxiv.org/abs/2612.09085)** | arXiv:2612.09085 · 2026-12-09 | `01` `02` `03` | Paper | Paper | Long-horizon benchmark evaluating multimodal memory, personalization, and proactive assistance over realistic continuous personal life traces. **Takeaway**: Bridges continuous ambient sensing directly to end-to-end proactive assistance evaluation. |
 | **[Coco: Continuous Context Observation for Local Proactive Agents](https://arxiv.org/abs/2611.13457)** | arXiv:2611.13457 · 2026-11-17 | `01` `02` `03` | Paper | Paper | Investigates local-first continuous desktop context observation powering proactive agents with strong privacy guarantees. **Takeaway**: Academic validation that continuous local observation + proactive assistance can work without shipping raw screens to the cloud. |
